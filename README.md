@@ -7,7 +7,7 @@ Include this preset for new development repositories.
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
 
   "extends": [
-    "github>MindTooth/renovate-default-preset"
+    "github>MindTooth/renovate-config"
   ],
 }
 ```
